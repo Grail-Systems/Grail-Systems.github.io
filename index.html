@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Grail Systems | Public records tools, built in Deep East Texas</title>
-<meta name="description" content="Grail Systems builds the tools behind Ground Truth Texas and the Aquifer Defense Grid: sourced maps, records tracking and legal deadline clocks. Built by Fawn Elizabeth Zion in Deep East Texas.">
+<meta name="description" content="Grail Systems turns public records into sourced files, live maps and legal deadline clocks for groups, lawyers and newsrooms. Permit Evidence Package, County Watch and business tech, built in Deep East Texas.">
 <meta property="og:title" content="Grail Systems">
 <meta property="og:description" content="We build the tools that put the public record to work. Free to the public, always.">
 <meta property="og:image" content="https://grailsystems.io/img/grail_share.jpg">
@@ -61,38 +61,68 @@ footer p{margin:0 0 8px}
 .nums span{color:var(--gt-dim);font-size:15px}
 .kit a{font-weight:700}
 @media (max-width:860px){.nums{grid-template-columns:minmax(0,1fr)}}
+.offers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:22px}
+.offers div{background:var(--gt-card);border:1px solid var(--gt-line);border-radius:6px;padding:22px;display:flex;flex-direction:column}
+.offers h3{font-size:25px;margin-bottom:8px}.offers p{margin:0 0 12px;color:var(--gt-dim)}
+.offers .price{margin-top:auto;font-family:"Libre Caslon Display",serif;font-size:30px;color:var(--gt-ink);line-height:1.1}
+.offers .price small{display:block;font:600 14px "Source Sans 3",sans-serif;color:var(--gt-dim);margin-top:4px}
+.case{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:start}
+.case ul{margin:0;padding-left:20px}.case li{margin-bottom:8px}
+@media (max-width:860px){.offers,.case{grid-template-columns:minmax(0,1fr)}}
 </style><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="twitter:card" content="summary_large_image">
 </head><body>
 <div class="wrap">
 <header class="bar"><a class="brand" href="/">Grail Systems<small>built in Deep East Texas</small></a>
-<nav class="top" aria-label="Main"><a href="https://groundtruthtexas.org/">Ground Truth Texas</a><a href="/carrizo_wilcox_aquifer/">Aquifer Defense Grid</a><a href="/lufkin-seats">Local seats</a><a href="/for-groups">For groups</a><a href="/donate">Support</a></nav></header>
-
-<a class="door" href="https://groundtruthtexas.org/">
- <p class="lab">Looking for the map?</p>
- <b>Ground Truth Texas &rarr;</b>
- <span>Every data center, crypto mine, power plant and industrial plant we can document in Texas, with sources, county pages and what people have done to stop them.</span>
-</a>
+<nav class="top" aria-label="Main"><a href="#offers">What we offer</a><a href="#case">Case study</a><a href="#work">Our work</a><a href="/for-groups">Prices</a><a href="mailto:contact@grailsystems.io">Contact</a></nav></header>
 
 <section class="hero">
  <p class="kick">Grail Systems</p>
  <h1>We build the tools that put the public record to work.</h1>
  <p class="kick" style="margin:14px 0 0;font-size:clamp(18px,1.8vw,22px)">A watchdog that never sleeps.</p>
- <p class="lede">Grail Systems is Fawn Elizabeth Zion&rsquo;s company. Our first client is the East Texas Legacy Coalition, and everything we built for it is free to the public.</p>
- <div class="btns"><a class="btn go" href="/for-groups">Get these tools for your county</a><a class="btn alt" href="mailto:contact@grailsystems.io">contact@grailsystems.io</a></div>
+ <p class="lede">We turn public records into sourced files, live maps and legal deadline clocks for groups, lawyers and newsrooms fighting big projects in their counties.</p>
+ <div class="btns"><a class="btn go" href="#offers">See what we offer</a><a class="btn alt" href="mailto:contact@grailsystems.io">contact@grailsystems.io</a></div>
 </section>
 
-<section class="band">
- <h2>What we&rsquo;ve built</h2>
+<section class="band" id="offers">
+ <h2>What we offer</h2>
+ <div class="prose"><p>The public tools stay free. What we charge for is our time and skill.</p></div>
+ <div class="offers">
+  <div><h3>Permit Evidence Package</h3><p>Everything a group or its lawyer needs for one permit fight: the affected-wells list, the drawdown map, the hearing record, the rules check, records requests with deadline clocks, and every fact tied to its document.</p><p class="price">$7,500<small>complex cases up to $15,000; rush work adds 25%</small></p></div>
+  <div><h3>County Watch</h3><p>Alerts, deadline clocks and project files for your counties, set up and kept running for you. For law firms and organizations.</p><p class="price">$499 / month<small>plus a one-time $1,500 setup</small></p></div>
+  <div><h3>Business tech</h3><p>Data pipelines, automation and AI call parsing for small businesses, built to fit how you already work.</p><p class="price">Early 2027<small>email us to get on the list</small></p></div>
+ </div>
+ <div class="btns"><a class="btn alt" href="/for-groups">Every plan and price</a></div>
+</section>
+
+<section class="band" id="case">
+ <h2>Case study: one groundwater permit fight</h2>
+ <div class="case">
+  <div class="prose">
+   <p>In 2026 a poultry company applied for permits to pump about 1.1 billion gallons a year near Lake Nacogdoches. Families nearby needed to know what that meant for their wells.</p>
+   <p>We pulled the District's own drawdown model, laid it over the wells the state measures, tracked every records request against its legal deadline, and published it all with sources. Landowners used it to sign up and file their own petitions.</p>
+   <p><a href="/pitman">See the drawdown map</a></p>
+  </div>
+  <ul>
+   <li>Drawdown lines placed over the state's measured wells</li>
+   <li>Records requests tracked with legal deadline clocks</li>
+   <li>The District's adopted rule quoted and checked against what was said</li>
+   <li>Every fact tied to the document it came from</li>
+  </ul>
+ </div>
+</section>
+
+<section class="band" id="work">
+ <h2>Our work</h2>
  <div class="nums">
   <div><b id="nProj">209</b><span>projects on the Texas map, each with sources</span></div>
-  <div><b id="nCounty">79</b><span>county pages with a free records-request builder</span></div>
+  <div><b id="nCounty">92</b><span>county pages with a free records-request builder</span></div>
   <div><b id="nReq">21</b><span>public records requests tracked, with legal deadline clocks</span></div>
  </div>
  <div class="kit">
-  <div><h3>Ground Truth Texas</h3><p>A statewide map of the projects coming to Texas communities, a page for every county with one, and a public corrections log. <a href="https://groundtruthtexas.org/">Open it</a></p></div>
-  <div><h3>Aquifer Defense Grid</h3><p>Projects, permits and water levels over the Carrizo-Wilcox on one map, plus every records request, what each agency did, and a clock on every legal deadline. <a href="/carrizo_wilcox_aquifer/">Open it</a></p></div>
-  <div><h3>The Pitman drawdown map</h3><p>Modeled drawdown maps for a pending groundwater permit, traced by hand and laid over the wells the state measures. <a href="/pitman">Open it</a></p></div>
+  <div><h3>Ground Truth Texas</h3><p>Our free statewide map of the data centers, crypto mines and power plants coming to Texas communities, with a page for every county that has one. <a href="https://groundtruthtexas.org/">Open it</a></p></div>
+  <div><h3>East Texas Legacy Coalition</h3><p>Our founding partner and first client, protecting the Carrizo-Wilcox Aquifer and the heritage of Deep East Texas. <a href="https://easttexaslegacy.org/">Visit</a></p></div>
+  <div><h3>Aquifer Defense Grid</h3><p>Projects, permits and water levels over the Carrizo-Wilcox on one map, plus every records request and a clock on every legal deadline. <a href="/carrizo_wilcox_aquifer/">Open it</a></p></div>
   <div><h3>What Works</h3><p>Every project on our map that Texans stopped, what stopped it, and the hard lessons. <a href="https://groundtruthtexas.org/what-works">Open it</a></p></div>
  </div>
 </section>
@@ -100,20 +130,20 @@ footer p{margin:0 0 8px}
 <section class="band">
  <h2>Work with us</h2>
  <div class="prose">
-  <p>We set up and run a County Watch for local groups, small newsrooms and attorneys: the records-request builder, deadline clocks and a public page your neighbors can trust. <a href="/for-groups">See how it works</a>.</p>
-  <p>Beyond public records, Grail Systems builds data pipelines, automation and AI call parsing for small businesses.</p>
-  <p>The records always stay free to the public. We don&rsquo;t charge the people we&rsquo;re protecting.</p>
+  <p>Email us with your county, what's coming if you know, and who's working on it. We'll tell you honestly what fits.</p>
+  <p>The records always stay free to the public. We don't charge the families we're protecting in our home counties, and we don't take money from developers or the companies we track.</p>
+  <div class="btns"><a class="btn go" href="mailto:contact@grailsystems.io?subject=Working%20with%20Grail%20Systems">contact@grailsystems.io</a></div>
  </div>
 </section>
 </div>
 
 <div class="wrap"><footer>
 <p>Grail Systems is designed and built by <a href="/carrizo_wilcox_aquifer/founder">Fawn Elizabeth Zion</a> in Deep East Texas. The East Texas Legacy Coalition is our founding partner and first client.</p>
-<p><a href="mailto:contact@grailsystems.io">contact@grailsystems.io</a> · <a href="https://github.com/Grail-Systems">GitHub</a> · <a href="/donate">Back the public tools</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a></p>
+<p><a href="mailto:contact@grailsystems.io">contact@grailsystems.io</a> · <a href="/for-groups">Prices</a> · <a href="/donate">Back the public tools</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a></p>
 </footer></div>
 <script>
-fetch('/data/projects.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(P){document.getElementById('nProj').textContent=P.length}).catch(function(){});
-fetch('/data/county_pages.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(C){var n=Array.isArray(C)?C.length:Object.keys(C).length;if(n)document.getElementById('nCounty').textContent=n}).catch(function(){});
+fetch('https://groundtruthtexas.org/data/projects.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(P){document.getElementById('nProj').textContent=P.length}).catch(function(){});
+fetch('https://groundtruthtexas.org/data/county_pages.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(C){var n=Array.isArray(C)?C.length:Object.keys(C).length;if(n)document.getElementById('nCounty').textContent=n}).catch(function(){});
 fetch('/carrizo_wilcox_aquifer/frontend/records.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(d){var n=(d.requests||[]).length;if(n)document.getElementById('nReq').textContent=n}).catch(function(){});
 </script>
 <script src="/donate.js" defer></script>
