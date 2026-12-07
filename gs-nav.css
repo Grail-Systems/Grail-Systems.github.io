@@ -1,0 +1,8 @@
+/* The Grail Systems menu, for pages that do not carry the home page styles */
+.gs-bar{display:flex;justify-content:space-between;align-items:center;gap:8px 16px;padding:18px 0;flex-wrap:wrap;border:0;background:none;text-align:left}
+.gs-brand{font-family:"Libre Caslon Display",Georgia,serif;font-size:22px;font-weight:400;color:inherit!important;text-decoration:none}
+.gs-brand small{font:600 13px "Source Sans 3",system-ui,sans-serif;opacity:.7;margin-left:8px}
+.gs-top{display:flex;gap:6px 18px;flex-wrap:wrap;font:600 15px "Source Sans 3",system-ui,sans-serif}
+.gs-top a{color:inherit!important;opacity:.72;text-decoration:none}
+.gs-top a:hover,.gs-top a:focus{opacity:1;text-decoration:underline}
+@media print{.gs-bar{display:none}}
